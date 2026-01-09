@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo app</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+
+</head>
+
+<body>
+    <form onsubmit="todo_app(event)">
+        <fieldset>
+            <legend>
+  <i class="bi bi-check2-square"></i> Todo App
+</legend>
+
+
+    <input type="text" class="userinput" required/>
+            <button type="submit">Add </button>
+        </fieldset> 
+    </form>
+    <div class="output"></div>
+    <script src="./main.mjs"></script> 
+</body>
+</html>
